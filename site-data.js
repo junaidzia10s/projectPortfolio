@@ -763,7 +763,7 @@ window.PORTFOLIO = {
       "project": null
     },
     {
-      "title": "Gold Medalist, National Level Science Talent Search Exam Awarding",
+      "title": "Gold Medalist, National Level Science Talent Search Exam",
       "event": "Unified Council (India)",
       "year": "2019",
       "detail": "Issued By: Unified Council (India)",
